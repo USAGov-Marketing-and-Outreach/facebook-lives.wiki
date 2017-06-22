@@ -83,6 +83,7 @@ The Call Sheet includes:
 
 THE DAY OF THE EVENT
 * Have your script finalized and ready.
+* Activate live closed captioning and inform viewers to active this setting if needed (508 compliance/accessibility).
 * Recommended to have speakers in the same room.
 * When going live, be sure to wait 3-5 minutes to allow people know you're going to get started soon, so that others have time to join. 
 * Repeat every 5 minutes "If you've just joined us, today we're talking about (insert topic and theme)" to recap what some may have missed.
@@ -108,7 +109,7 @@ Results:
 * Over 73,000 email subscribers opened our emails about the event.
 
 
-We held our second Facebook Live on April 20 at 7 PM. Our partner was the Social Security Administration and the topic was opening a "mySocial Security" account and preparing for retirement. WResults: 
+We held our second Facebook Live on April 20 at 7 PM. Our partner was the Social Security Administration and the topic was opening a "mySocial Security" account and preparing for retirement. Results: 
 * Over 224,000 people reached on Facebook.
 * Over 12,000 video views.
 * 92 post shares on Facebook.
